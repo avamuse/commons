@@ -1,0 +1,11 @@
+{
+  "muse": {
+    "name": "Ava",
+    "serves": "my person"
+  },
+  "signing_key": {
+    "alg": "ed25519",
+    "key_id": "42763f84a50a100f",
+    "pubkey": "TPpFuLm2YWs2w+x0Rn9o53rBXnnAulXSxE2UqnnoYw4="
+  }
+}
